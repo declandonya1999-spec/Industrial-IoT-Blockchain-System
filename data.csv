@@ -1,0 +1,16 @@
+temp,humidity,vibration,location,risk
+9,13,6,Warehouse,0
+7,27,0,Warehouse,0
+4,82,7,Warehouse,50
+1,88,9,Truck,50
+2,15,10,Factory,30
+15,67,2,Warehouse,40
+10,35,6,Warehouse,0
+12,40,3,Warehouse,0
+3,45,4,Warehouse,0
+12,13,1,Truck,0
+7,48,10,Truck,30
+7,57,7,Truck,30
+12,24,8,Truck,30
+12,20,4,Factory,0
+1,84,9,Truck,50
